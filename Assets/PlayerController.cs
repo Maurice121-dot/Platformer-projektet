@@ -56,5 +56,6 @@ public class PlayerController : MonoBehaviour
     {
       Destroy(other.gameObject);
     }
+    if (other.CompareTag("Hazard")) transform.position = Vector2.zero;
   }
 }
